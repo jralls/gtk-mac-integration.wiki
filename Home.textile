@@ -1,3 +1,1 @@
-This is a forked repository. Have a look at
-        "rhult's ige-mac-integration wiki":/rhult/ige-mac-integration
-        for more information.
+See http://sourceforge.net/apps/trac/gtk-osx/wiki/Integrate for more information.
