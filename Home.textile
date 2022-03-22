@@ -1,1 +1,1 @@
-See http://sourceforge.net/apps/trac/gtk-osx/wiki/Integrate for more information.
+See https://wiki.gnome.org/Projects/GTK/OSX for more information.
